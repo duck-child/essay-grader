@@ -1,0 +1,72 @@
+body {
+    font-family: fantasy;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: #f4eaff;
+    color: #000000;
+}
+
+h1 {
+    text-align: center;
+    color: #e46b6b;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.3rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    display: block;
+    margin-top: 1rem;
+    padding: 0.7rem 2rem;
+    background: #e46b6b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c45555;
+}
+
+#result {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#result h2 {
+    color: #e46b6b;
+    margin-bottom: 1rem;
+}
+
+#result ul {
+    padding-left: 1.2rem;
+}
+
+#result li {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+}
+
+.deduction {
+    color: #ff0000;
+    font-weight: bold;
+}

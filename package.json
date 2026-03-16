@@ -1,0 +1,26 @@
+{
+  "name": "essay-grader",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dictionary-en": "^4.0.0",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.0",
+    "nspell": "^2.1.5",
+    "spellchecker": "^3.7.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
